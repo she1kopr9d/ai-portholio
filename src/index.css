@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-editor-bg text-editor-text font-mono;
+  }
+}
+
+@layer components {
+  .terminal-text {
+    @apply text-terminal-green font-code;
+  }
+  
+  .code-block {
+    @apply bg-card-bg border border-border-color rounded-lg p-4 font-code text-sm;
+  }
+  
+  .neon-border {
+    @apply border border-terminal-green shadow-lg shadow-terminal-green/20;
+  }
+  
+  .glass-effect {
+    @apply bg-editor-sidebar/90 backdrop-blur-sm border border-border-color/50;
+  }
+  
+  .gradient-text {
+    @apply text-editor-function;
+  }
+  
+  .hover-glow {
+    @apply transition-all duration-300 hover:shadow-lg hover:shadow-terminal-green/30 hover:scale-105;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0d1117;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #30363d;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00ff00;
+}
+
+/* Selection color */
+::selection {
+  background: #00ff00;
+  color: #000;
+}
+
+/* Cursor animation */
+.typing-cursor {
+  animation: blink 1s infinite;
+}
+
+/* Floating elements */
+.floating {
+  animation: float 6s ease-in-out infinite;
+}
+
+/* Glow effect */
+.glow-effect {
+  animation: glow 2s ease-in-out infinite alternate;
+}

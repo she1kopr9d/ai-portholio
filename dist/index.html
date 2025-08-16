@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portholio - Программистское Портфолио</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Source+Code+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      
+      body {
+        font-family: 'JetBrains Mono', monospace;
+        background: #0d1117;
+        color: #ffffff;
+        overflow-x: hidden;
+      }
+      
+      /* Matrix background effect */
+      .matrix-bg {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: -1;
+        opacity: 0.03;
+        background: linear-gradient(90deg, transparent 98%, #00ff41 100%);
+        background-size: 50px 50px;
+        animation: matrix 20s linear infinite;
+      }
+      
+      @keyframes matrix {
+        0% { transform: translateY(-100%); }
+        100% { transform: translateY(100vh); }
+      }
+    </style>
+    <script type="module" crossorigin src="/assets/index-CL8x8DYH.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CEQgBAk0.css">
+  </head>
+  <body>
+    <div class="matrix-bg"></div>
+    <div id="root"></div>
+  </body>
+</html>
